@@ -4,7 +4,7 @@
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-$RepoName = "xoenglish-mcp"
+$OrgRepo = "xoenglish/xoenglish-mcp"
 $Homepage = "https://www.xoenglish.com/"
 $Description = "Zero-dependency MCP Server & AI Agent Skill for XO English — search 4.77M+ authentic timestamped English sentences across TV shows, movies, TED talks, and books with 4-register distribution."
 
@@ -18,8 +18,11 @@ if (-not $hasCommit) {
     git commit -m "feat: initial release of xoenglish-mcp server & universal agent skill (v1.0.0)"
 }
 
-Write-Host "Creating public GitHub repository $RepoName with homepage $Homepage ..."
-gh repo create $RepoName --public --source=. --remote=origin --description $Description --homepage $Homepage --push
+Write-Host "Updating Organization profile metadata for xoenglish ..."
+gh api --method PATCH /orgs/xoenglish -f blog="$Homepage" -f email="support@xoenglish.com" -f name="XO English" -f description="4.77M+ Timestamped Multi-Register English Corpus (TV, Film, Speeches & Books)" 2>$null | Out-Null
+
+Write-Host "Creating public GitHub repository $OrgRepo with homepage $Homepage ..."
+gh repo create $OrgRepo --public --source=. --remote=origin --description $Description --homepage $Homepage --push
 
 $OwnerRepo = (gh repo view --json nameWithOwner -q ".nameWithOwner").Trim()
 Write-Host "Configuring 14 high-intent GitHub SEO topics on $OwnerRepo ..."

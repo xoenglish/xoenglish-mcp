@@ -31,7 +31,7 @@ Once `xoenglish-mcp` is pushed to GitHub (`https://github.com/<owner>/xoenglish-
 - **Target Repo**: `https://github.com/punkpeye/awesome-mcp-servers` (60,000+ stars!)
 - **PR Entry Line (under `Education` or `Search & Data Extraction`)**:
   ```markdown
-  - [speaktosi/xoenglish-mcp](https://github.com/speaktosi/xoenglish-mcp) 🐍 📇 ☁️ - Search 4.77M+ timestamped English sentences across TV shows, movies, TED talks, and classic books on [XO English](https://www.xoenglish.com/) with 4-register frequency distribution and morphological idiom matching.
+  - [xoenglish/xoenglish-mcp](https://github.com/xoenglish/xoenglish-mcp) 🐍 📇 ☁️ - Search 4.77M+ timestamped English sentences across TV shows, movies, TED talks, and classic books on [XO English](https://www.xoenglish.com/) with 4-register frequency distribution and morphological idiom matching.
   ```
 
 ## 6. Open-Source `npm` Registry (`npmjs.com` — DR 94 Dofollow Homepage Link!)

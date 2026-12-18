@@ -41,7 +41,7 @@ Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Windsurf
   "mcpServers": {
     "xoenglish": {
       "command": "npx",
-      "args": ["-y", "github:speaktosi/xoenglish-mcp"]
+      "args": ["-y", "github:xoenglish/xoenglish-mcp"]
     }
   }
 }
@@ -50,7 +50,7 @@ Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Windsurf
 ### Option B: Local Python 3.8+ (Stdlib Only — Zero `pip` Packages Needed)
 
 ```bash
-git clone https://github.com/speaktosi/xoenglish-mcp.git
+git clone https://github.com/xoenglish/xoenglish-mcp.git
 ```
 
 ```json
