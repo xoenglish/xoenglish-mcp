@@ -1,0 +1,15 @@
+# Smithery.ai MCP configuration
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      xoApiKey:
+        type: string
+        description: "Optional XO English Partner API key (from https://www.xoenglish.com/docs/api/) for 15-180s video scene streams. Leave empty for free 4.77M-sentence corpus & register search."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/xoenglish-mcp.mjs'],
+      env: config && config.xoApiKey ? { XO_API_KEY: config.xoApiKey } : {}
+    })

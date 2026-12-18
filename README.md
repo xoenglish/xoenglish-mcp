@@ -1,0 +1,116 @@
+# XO English MCP Server & AI Agent Skill
+
+[![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
+[![Sentences](https://img.shields.io/badge/Indexed_Lines-4.77M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](./package.json)
+
+**Give Claude, ChatGPT, Cursor, Windsurf, and AI language tutors instant access to 4.77M+ authentic, timestamped English sentences across TV shows, movies, TED talks, and classic books.**
+
+Most AI language prompts and subtitle-clip tools suffer from two blind spots:
+1. **Literal string matching fails on real English idioms**: Searching `worth one's while` or `pull oneself up by one's bootstraps` misses `worth her while` or `pulled himself up`.
+2. **Single-medium subtitle tools hide register**: Hearing a phrase in a 1990s crime film doesn't tell an ESL learner or writer whether it belongs in casual conversation, a boardroom keynote, or 19th-century fiction.
+
+**`xoenglish-mcp`** connects any MCP client or AI agent directly to **[XO English](https://www.xoenglish.com/)**:
+- **4-Register Frequency Distribution**: Side-by-side counts and percentages across **TV Series**, **Movies**, **Speeches & TED Talks**, and **Classic Literature** ([methodology & corpus study](https://www.xoenglish.com/research/english-registers-corpus-study/)).
+- **Inflection & Pronoun-Slot Engine (`xo-search-v3`)**: Automatically expands verb inflections and dictionary placeholders (`one's`, `oneself`, `somebody`, `something`) in ~3 ms.
+- **Exact Episode & Second Timestamps**: Jumps straight to the scene (`Billions · S01E04 @ 27:59`, `Gossip Girl · S02E01 @ 38:03`) with surrounding dialogue context (`before` / `after` turns) and listening links.
+- **Zero Dependencies & Zero Config**: Runs out of the box on standard **Node.js 18+** or **Python 3.8+** with **no API key required** for core corpus & register tools (optional `XO_API_KEY` unlocks 15–180s HLS/MP4 video scene streams via the [XO English Partner API](https://www.xoenglish.com/docs/api/)).
+
+---
+
+## Live Example
+
+Ask your AI assistant:
+> *"How do native speakers actually use 'give someone the benefit of the doubt'? Is it casual or formal, and can you show me real TV/movie scenes?"*
+
+`xoenglish-mcp` queries the 4.77M-sentence corpus and returns:
+- **Register Diagnosis**: Conversational & cross-register idiomatic English with exact distribution across TV, Film, Speeches, and Books.
+- **Timestamped Dialogue**: Verbatim lines such as *Gossip Girl · S01E16 @ 32:30* (*"I'm gonna do something out of character and give you the benefit of the doubt."*) with surrounding lines and direct links to [give someone the benefit of the doubt](https://www.xoenglish.com/phrase/give-someone-the-benefit-of-the-doubt/).
+
+---
+
+## Quick Start (MCP Server)
+
+### Option A: Zero-Install via `npx` (Node.js 18+)
+
+Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Windsurf MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "xoenglish": {
+      "command": "npx",
+      "args": ["-y", "github:speaktosi/xoenglish-mcp"]
+    }
+  }
+}
+```
+
+### Option B: Local Python 3.8+ (Stdlib Only — Zero `pip` Packages Needed)
+
+```bash
+git clone https://github.com/speaktosi/xoenglish-mcp.git
+```
+
+```json
+{
+  "mcpServers": {
+    "xoenglish": {
+      "command": "python",
+      "args": ["/path/to/xoenglish-mcp/src/xoenglish_mcp/server.py"]
+    }
+  }
+}
+```
+
+*(Optional: Add `"env": { "XO_API_KEY": "your_key" }` to unlock 15–180s playable scene streams via `/api/v1/scenes`. Request a key or view docs at [xoenglish.com/docs/api](https://www.xoenglish.com/docs/api/).)*
+
+---
+
+## Universal Agent Skill (ChatGPT, Claude Code, Codex, Cursor, Antigravity)
+
+If you use an agent environment that loads `SKILL.md` bundles instead of stdio MCP servers:
+
+1. **Download Zip**: Grab [`dist/xoenglish-skill.zip`](./dist/xoenglish-skill.zip) and import it into ChatGPT Skills or Claude Skills.
+2. **Or Copy Folder**: Copy [`skills/xoenglish/SKILL.md`](./skills/xoenglish/SKILL.md) into your workspace `.claude/skills/xoenglish/SKILL.md`, `.agents/skills/xoenglish/SKILL.md`, or `~/.gemini/antigravity/skills/xoenglish/SKILL.md`.
+
+---
+
+## Available MCP Tools
+
+| Tool | API Key Required? | What It Does |
+| --- | :---: | --- |
+| `search_english_corpus` | **No** | Searches 4.77M+ lines across TV, Movies, TED/Speeches, and Books with morphological/pronoun-slot matching, 4-register distribution, surrounding dialogue context, and direct listening URLs. |
+| `search_work_quotes` | **No** | Searches dialogue lines and exact `MM:SS` timestamps inside a specific TV series, film, TED talk, or novel (e.g., [Gossip Girl](https://www.xoenglish.com/tv/gossip-girl/), [Peaky Blinders](https://www.xoenglish.com/tv/peaky-blinders/), [Pride and Prejudice](https://www.xoenglish.com/book/pride-and-prejudice/)). |
+| `compare_phrase_registers` | **No** | Compares 2–5 synonyms or expressions side-by-side (e.g., `["figure out", "ascertain", "get to the bottom of"]`) across all 4 registers to prevent register mismatch. |
+| `find_playable_scenes` | Optional (`XO_API_KEY`) | Retrieves complete 15–180s playable conversational scenes for situational English practice (gracefully falls back to free timestamped search if unset). |
+
+---
+
+## CLI Demo
+
+Test either runtime directly from your terminal:
+
+```bash
+# Node.js
+node ./bin/xoenglish-mcp.mjs --demo "worth one's while"
+
+# Python
+python ./src/xoenglish_mcp/server.py --demo "go right over one's head"
+```
+
+---
+
+## Explore the Open Web Corpus
+
+- **Live Search Engine**: [https://www.xoenglish.com/](https://www.xoenglish.com/)
+- **English Idioms & Phrasal Verbs (2,600+ Entries)**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/)
+- **Practical Spoken Expressions**: [https://www.xoenglish.com/expressions/](https://www.xoenglish.com/expressions/)
+- **Exam Vocabulary (IELTS, TOEFL, GRE, BEC, CET)**: [https://www.xoenglish.com/browse/](https://www.xoenglish.com/browse/)
+- **Multi-Register Corpus Linguistic Study**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
+- **Partner & Agent API Documentation**: [https://www.xoenglish.com/docs/api/](https://www.xoenglish.com/docs/api/)
+
+## License
+
+[MIT](./LICENSE) © [XO English](https://www.xoenglish.com/)

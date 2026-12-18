@@ -1,0 +1,48 @@
+{
+  "name": "xoenglish-mcp",
+  "version": "1.0.0",
+  "description": "MCP server & AI Agent Skill for XO English — search 4.77M+ authentic timestamped English lines across TV shows, movies, TED talks, and classic books with 4-register frequency distribution and pronoun-slot matching.",
+  "type": "module",
+  "homepage": "https://www.xoenglish.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/speaktosi/xoenglish-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/speaktosi/xoenglish-mcp/issues"
+  },
+  "bin": {
+    "xoenglish-mcp": "./bin/xoenglish-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/xoenglish-mcp.mjs",
+    "demo": "node ./bin/xoenglish-mcp.mjs --demo \"worth one's while\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "agent-skill",
+    "english-learning",
+    "corpus-linguistics",
+    "esl",
+    "efl",
+    "idioms",
+    "movie-quotes",
+    "tv-subtitles",
+    "spoken-english",
+    "xoenglish"
+  ],
+  "author": "XO English <support@xoenglish.com> (https://www.xoenglish.com/)",
+  "license": "MIT"
+}
