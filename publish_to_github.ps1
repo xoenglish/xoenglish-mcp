@@ -18,9 +18,6 @@ if (-not $hasCommit) {
     git commit -m "feat: initial release of xoenglish-mcp server & universal agent skill (v1.0.0)"
 }
 
-Write-Host "Updating Organization profile metadata for xoenglish ..."
-gh api --method PATCH /orgs/xoenglish -f blog="$Homepage" -f email="support@xoenglish.com" -f name="XO English" -f description="4.77M+ Timestamped Multi-Register English Corpus (TV, Film, Speeches & Books)" 2>$null | Out-Null
-
 Write-Host "Creating public GitHub repository $OrgRepo with homepage $Homepage ..."
 gh repo create $OrgRepo --public --source=. --remote=origin --description $Description --homepage $Homepage --push
 
