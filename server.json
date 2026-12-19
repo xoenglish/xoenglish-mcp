@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.xoenglish/xoenglish-mcp",
+  "description": "Search 4.84M+ timestamped English sentences across TV, movies, TED talks, and books with 4-register stats.",
+  "repository": {
+    "url": "https://github.com/xoenglish/xoenglish-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "homepage": "https://www.xoenglish.com/"
+}

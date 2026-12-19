@@ -108,10 +108,14 @@ python ./src/xoenglish_mcp/server.py --demo "go right over one's head"
 ## Explore the Open Web Corpus
 
 - **Live Search Engine**: [https://www.xoenglish.com/](https://www.xoenglish.com/)
-- **English Idioms & Phrasal Verbs (2,600+ Entries)**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/)
+- **English Idioms & Phrasal Verbs (2,650+ Entries)**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/)
 - **Practical Spoken Expressions**: [https://www.xoenglish.com/expressions/](https://www.xoenglish.com/expressions/)
-- **Exam Vocabulary (IELTS, TOEFL, GRE, BEC, CET)**: [https://www.xoenglish.com/browse/](https://www.xoenglish.com/browse/)
+- **Exam Vocabulary (IELTS, TOEFL, GRE, BEC, CET)**: [https://www.xoenglish.com/browse/exam-vocab/](https://www.xoenglish.com/browse/exam-vocab/)
+- **Free ESL & TESOL Teacher Worksheets & Embeds**: [https://www.xoenglish.com/teachers/](https://www.xoenglish.com/teachers/)
+- **2026 Video & Corpus Tool Benchmarks**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) ([PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/))
 - **Multi-Register Corpus Linguistic Study**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
+- **Browser Extensions (Chrome · Edge · Firefox)**: [https://www.xoenglish.com/extensions/](https://www.xoenglish.com/extensions/)
+- **OpenAI Custom GPT OpenAPI Schema**: [https://www.xoenglish.com/openapi-gpt.json](https://www.xoenglish.com/openapi-gpt.json) · **[llms.txt](https://www.xoenglish.com/llms.txt)**
 - **Partner & Agent API Documentation**: [https://www.xoenglish.com/docs/api/](https://www.xoenglish.com/docs/api/)
 
 ## License
