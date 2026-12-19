@@ -6,7 +6,7 @@ Set-Location $PSScriptRoot
 
 $OrgRepo = "xoenglish/xoenglish-mcp"
 $Homepage = "https://www.xoenglish.com/"
-$Description = "Zero-dependency MCP Server & AI Agent Skill for XO English — search 4.77M+ authentic timestamped English sentences across TV shows, movies, TED talks, and books with 4-register distribution."
+$Description = "Zero-dependency MCP Server & AI Agent Skill for XO English — search 4.84M+ authentic timestamped English sentences across TV shows, movies, TED talks, and books with 4-register distribution."
 
 if (-not (Test-Path ".git")) {
     git init -b main
@@ -45,7 +45,7 @@ foreach ($t in $Topics) {
 
 if (Test-Path ".\dist\xoenglish-skill.zip") {
     Write-Host "Creating v1.0.0 GitHub Release with xoenglish-skill.zip ..."
-    gh release create v1.0.0 ".\dist\xoenglish-skill.zip" --title "v1.0.0 — XO English MCP Server & Universal Agent Skill" --notes "Initial stable release: zero-dependency Node.js 18+ & Python 3.8+ MCP server + downloadable Skill bundle for ChatGPT, Claude, Cursor, Windsurf, and Antigravity. Powered by https://www.xoenglish.com/ (4.77M+ timestamped sentences across TV, Film, TED Talks, and Books)."
+    gh release create v1.0.0 ".\dist\xoenglish-skill.zip" --title "v1.0.0 — XO English MCP Server & Universal Agent Skill" --notes "Initial stable release: zero-dependency Node.js 18+ & Python 3.8+ MCP server + downloadable Skill bundle for ChatGPT, Claude, Cursor, Windsurf, and Antigravity. Powered by https://www.xoenglish.com/ (4.84M+ timestamped sentences across TV, Film, TED Talks, and Books)."
 }
 
 Write-Host "SUCCESS! Live repository: https://github.com/$OwnerRepo"

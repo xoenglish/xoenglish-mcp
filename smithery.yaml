@@ -6,7 +6,7 @@ startCommand:
     properties:
       xoApiKey:
         type: string
-        description: "Optional XO English Partner API key (from https://www.xoenglish.com/docs/api/) for 15-180s video scene streams. Leave empty for free 4.77M-sentence corpus & register search."
+        description: "Optional XO English Partner API key (from https://www.xoenglish.com/docs/api/) for 15-180s video scene streams. Leave empty for free 4.84M-sentence corpus & register search."
   commandFunction: |-
     (config) => ({
       command: 'node',

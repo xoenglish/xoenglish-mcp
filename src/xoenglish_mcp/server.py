@@ -74,7 +74,7 @@ def diagnose_register(counts: dict) -> str:
     bk = int(counts.get("book") or 0)
     total = tv + mv + sp + bk
     if total == 0:
-        return "No exact attestations in the 4.77M-sentence corpus."
+        return "No exact attestations in the 4.84M-sentence corpus."
     screen_pct = round((tv + mv) * 100 / total)
     speech_pct = round(sp * 100 / total)
     book_pct = round(bk * 100 / total)
@@ -219,7 +219,7 @@ def tool_compare_registers(args: dict) -> str:
     if len(phrases) < 2:
         raise ValueError("Provide 2 to 5 English words or phrases in 'phrases' to compare.")
     out = [
-        "# Multi-Register English Usage Comparison (XO English 4.77M Corpus)",
+        "# Multi-Register English Usage Comparison (XO English 4.84M Corpus)",
         "",
         "| Expression | Total Hits | TV | Film | TED/Speeches | Books | Register Profile |",
         "| --- | ---: | ---: | ---: | ---: | ---: | --- |",
@@ -262,7 +262,7 @@ def tool_find_playable_scenes(args: dict) -> str:
 TOOLS = [
     {
         "name": "search_english_corpus",
-        "description": "Search 4.77M+ authentic English sentences across TV shows, movies, TED talks, and classic books on XO English. Supports morphological & pronoun-slot matching (e.g. 'worth one\\'s while' matches 'worth her while'). Returns 4-register frequency distribution, surrounding dialogue context, exact timestamps, and direct reference links. Works out of the box with no API key.",
+        "description": "Search 4.84M+ authentic English sentences across TV shows, movies, TED talks, and classic books on XO English. Supports morphological & pronoun-slot matching (e.g. 'worth one\\'s while' matches 'worth her while'). Returns 4-register frequency distribution, surrounding dialogue context, exact timestamps, and direct reference links. Works out of the box with no API key.",
         "inputSchema": {
             "type": "object",
             "properties": {

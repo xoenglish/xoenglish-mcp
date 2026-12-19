@@ -21,7 +21,7 @@ Once `xoenglish-mcp` is pushed to GitHub (`https://github.com/<owner>/xoenglish-
   - **Repository URL**: `https://github.com/<owner>/xoenglish-mcp`
   - **Homepage / Website**: `https://www.xoenglish.com/`
   - **Category**: `Education` / `Search` / `Knowledge & Memory`
-  - **Short Description**: `Search 4.77M+ authentic timestamped English lines across TV shows, movies, TED talks, and books with 4-register distribution and pronoun-slot matching.`
+  - **Short Description**: `Search 4.84M+ authentic timestamped English lines across TV shows, movies, TED talks, and books with 4-register distribution and pronoun-slot matching.`
 
 ## 4. PulseMCP (DR 69 — Weekly Newsletter + Google-Indexed Directory)
 - **Submit URL**: `https://www.pulsemcp.com/submit`
@@ -31,7 +31,7 @@ Once `xoenglish-mcp` is pushed to GitHub (`https://github.com/<owner>/xoenglish-
 - **Target Repo**: `https://github.com/punkpeye/awesome-mcp-servers` (60,000+ stars!)
 - **PR Entry Line (under `Education` or `Search & Data Extraction`)**:
   ```markdown
-  - [xoenglish/xoenglish-mcp](https://github.com/xoenglish/xoenglish-mcp) 🐍 📇 ☁️ - Search 4.77M+ timestamped English sentences across TV shows, movies, TED talks, and classic books on [XO English](https://www.xoenglish.com/) with 4-register frequency distribution and morphological idiom matching.
+  - [xoenglish/xoenglish-mcp](https://github.com/xoenglish/xoenglish-mcp) 🐍 📇 ☁️ - Search 4.84M+ timestamped English sentences across TV shows, movies, TED talks, and classic books on [XO English](https://www.xoenglish.com/) with 4-register frequency distribution and morphological idiom matching.
   ```
 
 ## 6. Open-Source `npm` Registry (`npmjs.com` — DR 94 Dofollow Homepage Link!)

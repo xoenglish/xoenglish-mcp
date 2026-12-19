@@ -3,7 +3,7 @@
  * XO English MCP Server (Zero-Dependency Node.js 18+ Implementation)
  * Official Corpus & Spoken English Context Engine — https://www.xoenglish.com/
  *
- * Searches 4.77M+ authentic timestamped English lines across 4 registers:
+ * Searches 4.84M+ authentic timestamped English lines across 4 registers:
  * TV Series, Movies, TED/Public Speeches, and Classic Books.
  */
 
@@ -73,7 +73,7 @@ function diagnoseRegister(counts) {
   const sp = Number(counts.speech || 0);
   const bk = Number(counts.book || 0);
   const total = tv + mv + sp + bk;
-  if (total === 0) return "No exact attestations in the 4.77M-sentence corpus.";
+  if (total === 0) return "No exact attestations in the 4.84M-sentence corpus.";
   const screenPct = Math.round(((tv + mv) / total) * 100);
   const speechPct = Math.round((sp / total) * 100);
   const bookPct = Math.round((bk / total) * 100);
@@ -246,7 +246,7 @@ async function toolCompareRegisters(args) {
     rows.push({ phrase: p, total: tot, counts: c, note: diagnoseRegister(c) });
   }
   const out = [];
-  out.push("# Multi-Register English Usage Comparison (XO English 4.77M Corpus)");
+  out.push("# Multi-Register English Usage Comparison (XO English 4.84M Corpus)");
   out.push("");
   out.push("| Expression | Total Hits | TV | Film | TED/Speeches | Books | Register Profile |");
   out.push("| --- | ---: | ---: | ---: | ---: | ---: | --- |");
@@ -294,7 +294,7 @@ const TOOLS = [
   {
     name: "search_english_corpus",
     description:
-      "Search 4.77M+ authentic English sentences across TV shows, movies, TED talks, and classic books on XO English. Supports morphological & pronoun-slot matching (e.g. 'worth one\\'s while' matches 'worth her while'). Returns 4-register frequency distribution, surrounding dialogue context, exact timestamps, and direct listening/reference links. Works out of the box with no API key.",
+      "Search 4.84M+ authentic English sentences across TV shows, movies, TED talks, and classic books on XO English. Supports morphological & pronoun-slot matching (e.g. 'worth one\\'s while' matches 'worth her while'). Returns 4-register frequency distribution, surrounding dialogue context, exact timestamps, and direct listening/reference links. Works out of the box with no API key.",
     inputSchema: {
       type: "object",
       properties: {

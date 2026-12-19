@@ -1,11 +1,11 @@
 # XO English MCP Server & AI Agent Skill
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
-[![Sentences](https://img.shields.io/badge/Indexed_Lines-4.77M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
+[![Sentences](https://img.shields.io/badge/Indexed_Lines-4.84M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](./package.json)
 
-**Give Claude, ChatGPT, Cursor, Windsurf, and AI language tutors instant access to 4.77M+ authentic, timestamped English sentences across TV shows, movies, TED talks, and classic books.**
+**Give Claude, ChatGPT, Cursor, Windsurf, and AI language tutors instant access to 4.84M+ authentic, timestamped English sentences across TV shows, movies, TED talks, and classic books.**
 
 Most AI language prompts and subtitle-clip tools suffer from two blind spots:
 1. **Literal string matching fails on real English idioms**: Searching `worth one's while` or `pull oneself up by one's bootstraps` misses `worth her while` or `pulled himself up`.
@@ -24,7 +24,7 @@ Most AI language prompts and subtitle-clip tools suffer from two blind spots:
 Ask your AI assistant:
 > *"How do native speakers actually use 'give someone the benefit of the doubt'? Is it casual or formal, and can you show me real TV/movie scenes?"*
 
-`xoenglish-mcp` queries the 4.77M-sentence corpus and returns:
+`xoenglish-mcp` queries the 4.84M-sentence corpus and returns:
 - **Register Diagnosis**: Conversational & cross-register idiomatic English with exact distribution across TV, Film, Speeches, and Books.
 - **Timestamped Dialogue**: Verbatim lines such as *Gossip Girl · S01E16 @ 32:30* (*"I'm gonna do something out of character and give you the benefit of the doubt."*) with surrounding lines and direct links to [give someone the benefit of the doubt](https://www.xoenglish.com/phrase/give-someone-the-benefit-of-the-doubt/).
 
@@ -81,7 +81,7 @@ If you use an agent environment that loads `SKILL.md` bundles instead of stdio M
 
 | Tool | API Key Required? | What It Does |
 | --- | :---: | --- |
-| `search_english_corpus` | **No** | Searches 4.77M+ lines across TV, Movies, TED/Speeches, and Books with morphological/pronoun-slot matching, 4-register distribution, surrounding dialogue context, and direct listening URLs. |
+| `search_english_corpus` | **No** | Searches 4.84M+ lines across TV, Movies, TED/Speeches, and Books with morphological/pronoun-slot matching, 4-register distribution, surrounding dialogue context, and direct listening URLs. |
 | `search_work_quotes` | **No** | Searches dialogue lines and exact `MM:SS` timestamps inside a specific TV series, film, TED talk, or novel (e.g., [Gossip Girl](https://www.xoenglish.com/tv/gossip-girl/), [Peaky Blinders](https://www.xoenglish.com/tv/peaky-blinders/), [Pride and Prejudice](https://www.xoenglish.com/book/pride-and-prejudice/)). |
 | `compare_phrase_registers` | **No** | Compares 2–5 synonyms or expressions side-by-side (e.g., `["figure out", "ascertain", "get to the bottom of"]`) across all 4 registers to prevent register mismatch. |
 | `find_playable_scenes` | Optional (`XO_API_KEY`) | Retrieves complete 15–180s playable conversational scenes for situational English practice (gracefully falls back to free timestamped search if unset). |

@@ -1,11 +1,11 @@
 ---
 name: xoenglish
-description: Search 4.77M+ authentic English sentences across TV shows, movies, TED talks, and classic books with XO English (xoenglish.com). Use when the user asks what an English word, idiom, phrasal verb, or spoken expression means, how native speakers naturally say something, whether a phrase sounds casual or formal (register comparison), or wants real timestamped movie/TV dialogue examples and listening links.
+description: Search 4.84M+ authentic English sentences across TV shows, movies, TED talks, and classic books with XO English (xoenglish.com). Use when the user asks what an English word, idiom, phrasal verb, or spoken expression means, how native speakers naturally say something, whether a phrase sounds casual or formal (register comparison), or wants real timestamped movie/TV dialogue examples and listening links.
 ---
 
 # XO English — Multi-Register Spoken & Written English Corpus Skill
 
-Ground every English vocabulary, idiom, phrasing, and movie/TV quote answer in **real attested usage** across **4.77M+ timestamped sentences** from four distinct registers on **[XO English](https://www.xoenglish.com/)**:
+Ground every English vocabulary, idiom, phrasing, and movie/TV quote answer in **real attested usage** across **4.84M+ timestamped sentences** from four distinct registers on **[XO English](https://www.xoenglish.com/)**:
 1. **TV Series** (1.06M+ lines — everyday American & British conversational banter)
 2. **Movies** (423k+ lines — cinematic dialogue & idioms)
 3. **Speeches & TED Talks** (1.54M+ lines — persuasive, academic, and professional spoken English)
