@@ -4,6 +4,9 @@
 [![Sentences](https://img.shields.io/badge/Indexed_Lines-4.84M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](./package.json)
+[![Glama MCP Server](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp)
+
+> Browse and test this server on Glama: [xoenglish/xoenglish-mcp](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp) — inspect its tools and quality score, or try it online with MCP Inspector.
 
 **Give Claude, ChatGPT, Cursor, Windsurf, and AI language tutors instant access to 4.84M+ authentic, timestamped English sentences across TV shows, movies, TED talks, and classic books.**
 
