@@ -114,6 +114,7 @@ python ./src/xoenglish_mcp/server.py --demo "go right over one's head"
 - **Free ESL & TESOL Teacher Worksheets & Embeds**: [https://www.xoenglish.com/teachers/](https://www.xoenglish.com/teachers/)
 - **2026 Video & Corpus Tool Benchmarks**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) ([PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/))
 - **Multi-Register Corpus Linguistic Study**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
+- **Open Research Paper & CC BY 4.0 Replication Dataset**: [Register Stratification & Open-Slot Idiom Retrieval (2026)](https://xoenglish.github.io/exam-vocab-register-study/) · Zenodo DOI [`10.5281/zenodo.25446315`](https://doi.org/10.5281/zenodo.25446315)
 - **Browser Extensions (Chrome · Edge · Firefox)**: [https://www.xoenglish.com/extensions/](https://www.xoenglish.com/extensions/)
 - **OpenAI Custom GPT OpenAPI Schema**: [https://www.xoenglish.com/openapi-gpt.json](https://www.xoenglish.com/openapi-gpt.json) · **[llms.txt](https://www.xoenglish.com/llms.txt)**
 - **Partner & Agent API Documentation**: [https://www.xoenglish.com/docs/api/](https://www.xoenglish.com/docs/api/)
