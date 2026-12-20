@@ -108,16 +108,15 @@ python ./src/xoenglish_mcp/server.py --demo "go right over one's head"
 ## Explore the Open Web Corpus
 
 - **Live Search Engine**: [https://www.xoenglish.com/](https://www.xoenglish.com/)
-- **English Idioms & Phrasal Verbs (2,650+ Entries)**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/)
-- **Practical Spoken Expressions**: [https://www.xoenglish.com/expressions/](https://www.xoenglish.com/expressions/)
+- **Free Interactive Corpus Micro-Tools (No Sign-Up)**: [All Tools](https://www.xoenglish.com/tools/) · [Formal vs. Informal Register Checker](https://www.xoenglish.com/tools/register-checker/) · [Business vs. Casual Tone Comparator](https://www.xoenglish.com/tools/business-vs-casual-english/) · [Phrasal Verb & Pronoun-Slot Finder](https://www.xoenglish.com/tools/phrasal-verb-finder/) · [IELTS Speaking Clip Finder](https://www.xoenglish.com/tools/ielts-speaking-clips/) · [25 TV Shows Explorer](https://www.xoenglish.com/tools/tv-show-english-explorer/)
+- **English Idioms & Phrasal Verbs (2,653+ Entries)**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/) · [Practical Spoken Expressions](https://www.xoenglish.com/expressions/) · [Spoken Study Packs (`/pack/`)](https://www.xoenglish.com/pack/)
 - **Exam Vocabulary (IELTS, TOEFL, GRE, BEC, CET)**: [https://www.xoenglish.com/browse/exam-vocab/](https://www.xoenglish.com/browse/exam-vocab/)
 - **Free ESL & TESOL Teacher Worksheets & Embeds**: [https://www.xoenglish.com/teachers/](https://www.xoenglish.com/teachers/)
 - **2026 Video & Corpus Tool Benchmarks**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) ([PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/))
-- **Multi-Register Corpus Linguistic Study**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
+- **Corpus Linguistics Research Hub**: [https://www.xoenglish.com/research/](https://www.xoenglish.com/research/) · [4.84M Register Study](https://www.xoenglish.com/research/english-registers-corpus-study/) · Series Studies: [Friends](https://www.xoenglish.com/research/friends-english-corpus-analysis/) · [Modern Family](https://www.xoenglish.com/research/modern-family-english-corpus-analysis/) · [Suits](https://www.xoenglish.com/research/suits-english-corpus-analysis/) · [Young Sheldon](https://www.xoenglish.com/research/young-sheldon-english-corpus-analysis/) · [Gossip Girl](https://www.xoenglish.com/research/gossip-girl-english-corpus-analysis/)
 - **Open Research Paper & CC BY 4.0 Replication Dataset**: [Register Stratification & Open-Slot Idiom Retrieval (2026)](https://xoenglish.github.io/exam-vocab-register-study/) · Zenodo DOI [`10.5281/zenodo.25446315`](https://doi.org/10.5281/zenodo.25446315)
-- **Browser Extensions (Chrome · Edge · Firefox)**: [https://www.xoenglish.com/extensions/](https://www.xoenglish.com/extensions/)
-- **OpenAI Custom GPT OpenAPI Schema**: [https://www.xoenglish.com/openapi-gpt.json](https://www.xoenglish.com/openapi-gpt.json) · **[llms.txt](https://www.xoenglish.com/llms.txt)**
-- **Partner & Agent API Documentation**: [https://www.xoenglish.com/docs/api/](https://www.xoenglish.com/docs/api/)
+- **Developer, API & Agent Ecosystem**: [Developer Hub](https://www.xoenglish.com/docs/) · [Partner API](https://www.xoenglish.com/docs/api/) · [Browser Extensions (Chrome · Edge · Firefox)](https://www.xoenglish.com/extensions/) · [OpenAPI GPT Schema](https://www.xoenglish.com/openapi-gpt.json) · [llms.txt](https://www.xoenglish.com/llms.txt) · [Partners & Ecosystem](https://www.xoenglish.com/partners/)
+- **Localized Guides (9 Languages)**: [繁體中文](https://www.xoenglish.com/zh-hant/) · [日本語](https://www.xoenglish.com/ja/) · [한국어](https://www.xoenglish.com/ko/) · [Español](https://www.xoenglish.com/es/) · [Português](https://www.xoenglish.com/pt/) · [Deutsch](https://www.xoenglish.com/de/) · [Français](https://www.xoenglish.com/fr/) · [العربية](https://www.xoenglish.com/ar/)
 
 ## License
 
