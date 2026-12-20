@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xoenglish-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "Zero-dependency MCP server & Agent Skill for XO English — search 4.84M+ timestamped English sentences across TV shows, movies, TED talks, and books."
 readme = "README.md"
 requires-python = ">=3.8"

@@ -1,6 +1,7 @@
 {
   "name": "xoenglish-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.xoenglish/xoenglish-mcp",
   "description": "MCP server & AI Agent Skill for XO English — search 4.84M+ authentic timestamped English lines across TV shows, movies, TED talks, and classic books with 4-register frequency distribution and pronoun-slot matching.",
   "type": "module",
   "homepage": "https://www.xoenglish.com/",

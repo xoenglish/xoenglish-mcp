@@ -11,7 +11,7 @@ import readline from "node:readline";
 
 const SERVER_INFO = {
   name: "xoenglish-mcp",
-  version: "1.0.0",
+  version: "1.0.1",
 };
 
 const BASE_URL = (process.env.XOENGLISH_BASE_URL || "https://www.xoenglish.com").replace(/\/+$/, "");
