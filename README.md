@@ -1,6 +1,8 @@
 # XO English MCP Server & AI Agent Skill
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
+[![npm version](https://img.shields.io/npm/v/xoenglish-mcp?color=cb3837&logo=npm)](https://www.npmjs.com/package/xoenglish-mcp)
+[![PyPI version](https://img.shields.io/pypi/v/xoenglish-mcp?color=3775a9&logo=pypi&logoColor=white)](https://pypi.org/project/xoenglish-mcp/)
 [![Sentences](https://img.shields.io/badge/Indexed_Lines-4.84M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/xoenglish/xoenglish-mcp/blob/main/LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](https://github.com/xoenglish/xoenglish-mcp)
