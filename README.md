@@ -2,8 +2,8 @@
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
 [![Sentences](https://img.shields.io/badge/Indexed_Lines-4.84M%2B-0ea5e9)](https://www.xoenglish.com/corpus/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](./package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/xoenglish/xoenglish-mcp/blob/main/LICENSE)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](https://github.com/xoenglish/xoenglish-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp)
 
 > Browse and test this server on Glama: [xoenglish/xoenglish-mcp](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp) — inspect its tools and quality score, or try it online with MCP Inspector.
@@ -44,27 +44,30 @@ Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Windsurf
   "mcpServers": {
     "xoenglish": {
       "command": "npx",
-      "args": ["-y", "github:xoenglish/xoenglish-mcp"]
+      "args": ["-y", "xoenglish-mcp"]
     }
   }
 }
 ```
 
-### Option B: Local Python 3.8+ (Stdlib Only — Zero `pip` Packages Needed)
-
-```bash
-git clone https://github.com/xoenglish/xoenglish-mcp.git
-```
+### Option B: Zero-Install via `uvx` / `pipx` (Python 3.8+, Zero Dependencies)
 
 ```json
 {
   "mcpServers": {
     "xoenglish": {
-      "command": "python",
-      "args": ["/path/to/xoenglish-mcp/src/xoenglish_mcp/server.py"]
+      "command": "uvx",
+      "args": ["xoenglish-mcp"]
     }
   }
 }
+```
+
+Or run directly from source with Python stdlib only (no `pip` packages needed):
+
+```bash
+git clone https://github.com/xoenglish/xoenglish-mcp.git
+python /path/to/xoenglish-mcp/src/xoenglish_mcp/server.py
 ```
 
 *(Optional: Add `"env": { "XO_API_KEY": "your_key" }` to unlock 15–180s playable scene streams via `/api/v1/scenes`. Request a key or view docs at [xoenglish.com/docs/api](https://www.xoenglish.com/docs/api/).)*
@@ -75,8 +78,8 @@ git clone https://github.com/xoenglish/xoenglish-mcp.git
 
 If you use an agent environment that loads `SKILL.md` bundles instead of stdio MCP servers:
 
-1. **Download Zip**: Grab [`dist/xoenglish-skill.zip`](./dist/xoenglish-skill.zip) and import it into ChatGPT Skills or Claude Skills.
-2. **Or Copy Folder**: Copy [`skills/xoenglish/SKILL.md`](./skills/xoenglish/SKILL.md) into your workspace `.claude/skills/xoenglish/SKILL.md`, `.agents/skills/xoenglish/SKILL.md`, or `~/.gemini/antigravity/skills/xoenglish/SKILL.md`.
+1. **Download Zip**: Grab [`xoenglish-skill.zip`](https://github.com/xoenglish/xoenglish-mcp/releases/download/v1.0.1/xoenglish-skill.zip) and import it into ChatGPT Skills or Claude Skills.
+2. **Or Copy Folder**: Copy [`skills/xoenglish/SKILL.md`](https://github.com/xoenglish/xoenglish-mcp/blob/main/skills/xoenglish/SKILL.md) into your workspace `.claude/skills/xoenglish/SKILL.md`, `.agents/skills/xoenglish/SKILL.md`, or `~/.gemini/antigravity/skills/xoenglish/SKILL.md`.
 
 ---
 
@@ -115,9 +118,9 @@ python ./src/xoenglish_mcp/server.py --demo "go right over one's head"
 - **2026 Video & Corpus Tool Benchmarks**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) ([PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/))
 - **Corpus Linguistics Research Hub**: [https://www.xoenglish.com/research/](https://www.xoenglish.com/research/) · [4.84M Register Study](https://www.xoenglish.com/research/english-registers-corpus-study/) · Series Studies: [Friends](https://www.xoenglish.com/research/friends-english-corpus-analysis/) · [Modern Family](https://www.xoenglish.com/research/modern-family-english-corpus-analysis/) · [Suits](https://www.xoenglish.com/research/suits-english-corpus-analysis/) · [Young Sheldon](https://www.xoenglish.com/research/young-sheldon-english-corpus-analysis/) · [Gossip Girl](https://www.xoenglish.com/research/gossip-girl-english-corpus-analysis/)
 - **Open Research Paper & CC BY 4.0 Replication Dataset**: [Register Stratification & Open-Slot Idiom Retrieval (2026)](https://xoenglish.github.io/exam-vocab-register-study/) · Figshare DOI [`10.6084/m9.figshare.35444551`](https://doi.org/10.6084/m9.figshare.35444551) · KCWorks DOI [`10.17613/5zthy-eaf47`](https://doi.org/10.17613/5zthy-eaf47) · Zenodo DOI [`10.5281/zenodo.25446315`](https://doi.org/10.5281/zenodo.25446315)
-- **Developer, API & Agent Ecosystem**: [Developer Hub](https://www.xoenglish.com/docs/) · [Partner API](https://www.xoenglish.com/docs/api/) · [Browser Extensions (Chrome · Edge · Firefox)](https://www.xoenglish.com/extensions/) · [OpenAPI GPT Schema](https://www.xoenglish.com/openapi-gpt.json) · [llms.txt](https://www.xoenglish.com/llms.txt) · [Partners & Ecosystem](https://www.xoenglish.com/partners/)
+- **Developer, API & Agent Ecosystem**: [Developer Hub](https://www.xoenglish.com/docs/) · [Partner API](https://www.xoenglish.com/docs/api/) · [Browser Extensions](https://www.xoenglish.com/extensions/) ([Official Chrome Web Store](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)) · [OpenAPI GPT Schema](https://www.xoenglish.com/openapi-gpt.json) · [llms.txt](https://www.xoenglish.com/llms.txt) · [Partners & Ecosystem](https://www.xoenglish.com/partners/)
 - **Localized Guides (9 Languages)**: [繁體中文](https://www.xoenglish.com/zh-hant/) · [日本語](https://www.xoenglish.com/ja/) · [한국어](https://www.xoenglish.com/ko/) · [Español](https://www.xoenglish.com/es/) · [Português](https://www.xoenglish.com/pt/) · [Deutsch](https://www.xoenglish.com/de/) · [Français](https://www.xoenglish.com/fr/) · [العربية](https://www.xoenglish.com/ar/)
 
 ## License
 
-[MIT](./LICENSE) © [XO English](https://www.xoenglish.com/)
+[MIT](https://github.com/xoenglish/xoenglish-mcp/blob/main/LICENSE) © [XO English](https://www.xoenglish.com/)
