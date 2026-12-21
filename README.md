@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/xoenglish/xoenglish-mcp/blob/main/LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero_(Node_18%2B_%7C_Python_3.8%2B)-8b5cf6)](https://github.com/xoenglish/xoenglish-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xoenglish-xoenglish-mcp-e83a6905/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xoenglish-xoenglish-mcp-e83a6905)
+
 
 > Browse and test this server on Glama: [xoenglish/xoenglish-mcp](https://glama.ai/mcp/servers/xoenglish/xoenglish-mcp) — inspect its tools and quality score, or try it online with MCP Inspector.
 
